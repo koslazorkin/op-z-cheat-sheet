@@ -1,25 +1,42 @@
 # OP-Z Cheatsheet
 
-### Quick Shortcuts
-* **Play / Stop:** `▶` / `⏹`
-* **Live Record:** Hold `⏺` + `▶`
-* **Select Track:** Hold `↳` + `①`–`⑯`
-* **Mute Track:** Hold `🎚️` + `①`–`⑯`
-* **Change Tempo:** Hold `⏱️` + turn `🟢`
-* **Quantize Track:** Hold `↳` + turn `🟡`
-* **Add Step Component:** Hold `⇧` + `Step` + `White Key`
-* **Copy Pattern:** Hold `⧉` + `⇧`
-* **Erase Track:** Hold `↳` + `⏹`
+## Index & Function Buttons (Top Left )
+| Project | P |
+| Mixer | 🎚️ |
+| Tempo Metronome | ◬ |
+| Screen Display | ▭ |
 
-### General
-* Sequence: Hold Trig + key
-* Sequence v2: Hold Rec + keys
-* Live Record: Hold Rec + Play + key/Play
-* Stop Recording: Press Rec
+## Color Dials (Encoders)
+| Green Dial | 🟢 |
+| Blue Dial | 🔵 |
+| Yellow Dial | 🟡 |
+| Red Dial | 🔴 |
+
+## Transport & Transpose (Bottom Left)
+| Track Arrow | I |
+| Record | ⏺ |
+| Play | ▶ |
+| Stop | ⏹ |
+| Minus | ➖ |
+| Plus | ➕ |
+| Shift | ⬆ |
+
+### Quick Shortcuts
+* **Live Record:** Hold ⏺ + ▶
+* **Stop Recording:** Press ⏺
+* **Select Track:** Hold `↳` + `①`–`⑯`
+* **Sequence:** I + (seq 1-16)
+* **Mute Track:** Hold `🎚️` + `①`–`⑯`
+* **Change Tempo:** Hold ◬ + turn 🟢
+* **Quantize Track:** Hold I + turn 🟡
+* **Add Step Component:** Hold `⇧` + `Step` + `White Key`
+* 
+* **Copy Pattern:** Hold P + ⇧
+* **Erase Track:** Hold I + ⏹
 
 ### Global
-* Metronome Volume: Hold M + Red Dial
-* Swing: Hold M + Blue Dial
+* Metronome Volume: ◬ + 🔴
+* Swing: Hold ◬ + 🔵
 
 ### Projects
 * Select Project/Pattern: Hold P + key

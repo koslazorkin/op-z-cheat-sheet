@@ -1,25 +1,25 @@
 # OP-Z Cheatsheet
 
 ## Index & Function Buttons (Top Left )
-| Project | P |
-| Mixer | 🎚️ |
-| Tempo Metronome | ◬ |
-| Screen Display | ▭ |
+Project | P |
+Mixer | 🎚️ |
+Tempo Metronome | ◬ |
+Screen Display | ▭ |
 
 ## Color Dials (Encoders)
-| Green Dial | 🟢 |
-| Blue Dial | 🔵 |
-| Yellow Dial | 🟡 |
-| Red Dial | 🔴 |
+Green Dial | 🟢 |
+Blue Dial | 🔵 |
+Yellow Dial | 🟡 |
+Red Dial | 🔴 |
 
 ## Transport & Transpose (Bottom Left)
-| Track Arrow | I |
-| Record | ⏺ |
-| Play | ▶ |
-| Stop | ⏹ |
-| Minus | ➖ |
-| Plus | ➕ |
-| Shift | ⬆ |
+Track Arrow | I |
+Record | ⏺ |
+Play | ▶ |
+Stop | ⏹ |
+Minus | ➖ |
+Plus | ➕ |
+Shift | ⬆ |
 
 ### Quick Shortcuts
 * **Live Record:** Hold ⏺ + ▶

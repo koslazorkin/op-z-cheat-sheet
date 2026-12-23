@@ -30,9 +30,20 @@ Shift | ⬆ |
 * **Change Tempo:** Hold ◬ + turn 🟢
 * **Quantize Track:** Hold I + turn 🟡
 * **Add Step Component:** Hold `⇧` + `Step` + `White Key`
-* 
+
 * **Copy Pattern:** Hold P + ⇧
 * **Erase Track:** Hold I + ⏹
+
+### Delete
+**pattern** P + ⏺
+**track** I + ⏹
+**step comp** ⬆ + ⏹
+**automation** ⏺ + ⏹
+
+### Copy & Paste
+**sequence** P + ⬆x1
+**parameters** P + ⬆x2
+**instrument** P + ⬆x3
 
 ### Global
 * Metronome Volume: ◬ + 🔴

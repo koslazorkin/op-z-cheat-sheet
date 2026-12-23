@@ -35,15 +35,15 @@ Shift | ⬆ |
 * **Erase Track:** Hold I + ⏹
 
 ### Delete
-**pattern** P + ⏺
-**track** I + ⏹
-**step comp** ⬆ + ⏹
-**automation** ⏺ + ⏹
+* **pattern** P + ⏺
+* **track** I + ⏹
+* **step comp** ⬆ + ⏹
+* **automation** ⏺ + ⏹
 
 ### Copy & Paste
-**sequence** P + ⬆x1
-**parameters** P + ⬆x2
-**instrument** P + ⬆x3
+* **sequence** P + ⬆x1
+* **parameters** P + ⬆x2
+* **instrument** P + ⬆x3
 
 ### Global
 * Metronome Volume: ◬ + 🔴

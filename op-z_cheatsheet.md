@@ -1,25 +1,25 @@
 # OP-Z Cheatsheet
 
 ## Index & Function Buttons (Top Left )
-Project | P |
-Mixer | 🎚️ |
-Tempo Metronome | ◬ |
-Screen Display | ▭ |
+* Project | P |
+* Mixer | 🎚️ |
+* Tempo Metronome | ◬ |
+* Screen Display | ▭ |
 
 ## Color Dials (Encoders)
-Green Dial | 🟢 |
-Blue Dial | 🔵 |
-Yellow Dial | 🟡 |
-Red Dial | 🔴 |
+* Green Dial | 🟢 |
+* Blue Dial | 🔵 |
+* Yellow Dial | 🟡 |
+* Red Dial | 🔴 |
 
 ## Transport & Transpose (Bottom Left)
-Track Arrow | I |
-Record | ⏺ |
-Play | ▶ |
-Stop | ⏹ |
-Minus | ➖ |
-Plus | ➕ |
-Shift | ⬆ |
+* Track Arrow | I |
+* Record | ⏺ |
+* Play | ▶ |
+* Stop | ⏹ |
+* Minus | ➖ |
+* Plus | ➕ |
+* Shift | ⬆ |
 
 ### Quick Shortcuts
 * **Live Record:** Hold ⏺ + ▶
@@ -49,13 +49,15 @@ Shift | ⬆ |
 * Metronome Volume: ◬ + 🔴
 * Swing: Hold ◬ + 🔵
 
-### Projects
-* Select Project/Pattern: Hold P + key
-* Make Project Backup: Hold P + "+"
-* Recall Project Backup: Hold P + "-"
+### Projects/Patterns
+* Make Project Backup: Hold P + ➕
+* Recall Project Backup: Hold P + ➖
 * No Save Mode: Hold P + Track
 * Mute Track: Hold M + Trig
 * Change Mute Group: Hold M + key
+
+### Sample mode
+* Enable  ⏹ + ⏺
 
 ### Tracks
 * Select Track: Hold Track + Trig
